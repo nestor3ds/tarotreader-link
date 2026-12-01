@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TarotReader — Descargar en Google Play</title>
+  <meta name="description" content="Tiradas de tarot personalizadas con inteligencia artificial y carta natal en español e inglés. Disponible gratis en Google Play Store." />
+  <meta property="og:title" content="TarotReader — Tarot y Carta Natal con IA" />
+  <meta property="og:description" content="Descarga TarotReader gratis para Android en Google Play Store." />
+  <style>
+    :root {
+      --bg-top: #0b0917;
+      --bg-bottom: #18122b;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --border: rgba(212, 175, 55, 0.35);
+      --gold: #e6c36a;
+      --gold-strong: #d4af37;
+      --text-main: #f5f2eb;
+      --text-muted: #b8b2c8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background: radial-gradient(circle at top, #231942 0%, var(--bg-top) 60%, var(--bg-bottom) 100%);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .emblem {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 18px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #1b1530, #0d0a18);
+      border: 1.5px solid var(--gold-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.22);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      letter-spacing: 0.4px;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      line-height: 1.45;
+    }
+
+    .features {
+      text-align: left;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .features div {
+      margin-bottom: 6px;
+    }
+
+    .features div:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f0d27a 0%, #c89d28 100%);
+      color: #120d1d;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+      opacity: 0.92;
+    }
+
+    .hint {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .copy-box {
+      margin-top: 14px;
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: transparent;
+      color: var(--gold);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .dev {
+      margin-top: 22px;
+      font-size: 0.75rem;
+      color: rgba(184, 178, 200, 0.65);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="emblem" aria-hidden="true">🔮</div>
+    <h1>TarotReader</h1>
+    <p class="subtitle" id="subtitle">
+      Tiradas de tarot personalizadas con inteligencia artificial y carta natal en español e inglés.
+    </p>
+
+    <div class="features" id="features">
+      <div>✨ Interpretaciones contextuales al instante con IA</div>
+      <div>🌙 Generación de carta natal completa</div>
+      <div>📱 100% gratuita para Android en Google Play</div>
+    </div>
+
+    <a
+      id="playBtn"
+      class="btn-primary"
+      href="https://play.google.com/store/apps/details?id=com.nestor.tarotreader"
+      target="_top"
+      rel="noopener noreferrer"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M3.61 1.814L13.793 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.434V3.248c0-.553.23-1.064.61-1.434zm11.242 11.242l2.838 2.838-11.53 6.578 8.692-9.416zm3.927-2.24l2.393 1.365c.77.44.77 1.198 0 1.638l-2.393 1.365-3.133-3.133 3.133-1.235zM6.16 1.528l11.53 6.578-2.838 2.838L6.16 1.528z"/>
+      </svg>
+      <span id="btnText">Descargar en Google Play</span>
+    </a>
+
+    <p class="hint" id="hint">
+      Si abriste este enlace desde Instagram y no se abre la tienda automáticamente, toca los <strong>3 puntos (⋮)</strong> arriba a la derecha y elige <strong>"Abrir en Chrome"</strong>.
+    </p>
+
+    <button type="button" class="copy-box" id="copyBtn">Copiar enlace de Google Play</button>
+
+    <p class="dev">Desarrollado por Nds-Apps</p>
+  </main>
+
+  <script>
+    const PLAY_WEB_URL = "https://play.google.com/store/apps/details?id=com.nestor.tarotreader";
+    const PLAY_MARKET_URL = "market://details?id=com.nestor.tarotreader";
+    const isEnglish = !(navigator.language || "").toLowerCase().startsWith("es");
+
+    if (isEnglish) {
+      document.documentElement.lang = "en";
+      document.getElementById("subtitle").textContent =
+        "Personalized AI tarot readings and natal chart generation in English & Spanish.";
+      document.getElementById("features").innerHTML =
+        "<div>✨ Instant contextual AI tarot interpretations</div>" +
+        "<div>🌙 Complete natal chart generator</div>" +
+        "<div>📱 100% free for Android on Google Play</div>";
+      document.getElementById("btnText").textContent = "Get it on Google Play";
+      document.getElementById("hint").innerHTML =
+        'If Instagram blocks the store redirect, tap the <strong>3 dots (⋮)</strong> at the top right and select <strong>"Open in Chrome"</strong>.';
+      document.getElementById("copyBtn").textContent = "Copy Google Play link";
+    }
+
+    const playBtn = document.getElementById("playBtn");
+    playBtn.addEventListener("click", function (e) {
+      const isAndroid = /android/i.test(navigator.userAgent);
+      if (isAndroid) {
+        e.preventDefault();
+        window.location.href = PLAY_MARKET_URL;
+        setTimeout(function () {
+          window.location.href = PLAY_WEB_URL;
+        }, 700);
+      }
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", function () {
+      const btn = this;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(PLAY_WEB_URL).then(function () {
+          btn.textContent = isEnglish ? "Link copied!" : "¡Enlace copiado!";
+          setTimeout(function () {
+            btn.textContent = isEnglish ? "Copy Google Play link" : "Copiar enlace de Google Play";
+          }, 2000);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
